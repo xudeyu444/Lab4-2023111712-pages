@@ -1,0 +1,8 @@
+site_name: 个人主页
+site_url: https://xudeyu444.github.io/Lab4-2023111712-pages/
+theme:
+  name: material
+  language: zh
+nav:
+  - 首页: index.md
+  - 项目经历: projects.md
